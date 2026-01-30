@@ -11,7 +11,7 @@ body {
   line-height: 1.6;
 }
 
-/* HERO */
+
 .hero {
   background: #0f3d3e;
   color: #eaf4f2;
@@ -34,7 +34,6 @@ body {
   margin-bottom: 28px;
 }
 
-/* CTA */
 .cta {
   display: inline-block;
   background: #4fb3a2;
@@ -45,7 +44,6 @@ body {
   font-weight: 600;
 }
 
-/* SECTIONS */
 section {
   padding: 60px 20px;
 }
@@ -56,7 +54,6 @@ section h2 {
   font-size: 2rem;
 }
 
-/* SERVICES */
 .service-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -72,7 +69,6 @@ section h2 {
   box-shadow: 0 8px 20px rgba(0,0,0,0.05);
 }
 
-/* PROFILE */
 .profile-card {
   max-width: 900px;
   margin: auto;
@@ -96,7 +92,6 @@ section h2 {
   margin-bottom: 12px;
 }
 
-/* OFFICE */
 .office {
   background: #eef5f3;
   text-align: center;
@@ -114,7 +109,6 @@ section h2 {
   border-radius: 8px;
 }
 
-/* ABOUT */
 .about {
   max-width: 900px;
   margin: auto;
@@ -124,7 +118,6 @@ section h2 {
   margin-bottom: 16px;
 }
 
-/* CONTACT */
 .contact {
   background: #0f3d3e;
   color: #eaf4f2;
@@ -136,7 +129,6 @@ section h2 {
   margin: 0 auto 24px;
 }
 
-/* FOOTER */
 footer {
   text-align: center;
   padding: 20px;
